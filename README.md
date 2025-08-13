@@ -9,7 +9,7 @@
 ---
 
 ### 👥 Contributors
-- **Taylor Scadden** — Developer  
+- **Taylor Scadden (me)** — Developer  
 - **Gabriel Schumacher** — Developer  
 - **Jordon Draper** — Designer / Researcher  
 - **Nathan Ferrell** — Designer / Researcher
@@ -18,7 +18,7 @@
 
 ### ℹ️ About This Repository
 
-This repository contains a fork of the final version of the AI Learning Platform, developed as part of our Senior Project at Utah Valley University. The purpose of this fork is to provide a self-contained environment for hosting, maintaining, and extending the platform independently from the original contributors. By doing so, we ensure that all necessary tools and features remain accessible and manageable, regardless of changes to the upstream repository.
+This repository contains a fork of the final version of the AI Learning Platform, developed as part of our Senior Project at Utah Valley University. The purpose of this fork is to provide a self-contained environment for hosting, maintaining, and extending the platform independently from the original contributors. By doing so, I can ensure that all necessary tools and features remain accessible and manageable, regardless of changes to the upstream repository.
 
 > **Note:**  
 > This repository is not the original source. For the original project, visit [Gabriel-Schumacher/ai-learning-next](https://github.com/Gabriel-Schumacher/ai-learning-next). Please be aware that access to the original repository may be limited, as it is not maintained by me.
